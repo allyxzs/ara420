@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">ARA 420 Studio — fluxo de criação local</title>
+<desc id="d">Modelos e uploads entram no canvas Fabric.js, são editados em camadas e exportados em PNG, tudo no navegador.</desc>
+<style>.t{font:700 26px Georgia,serif;fill:#fff4e8;text-anchor:middle}.s{font:15px Arial,sans-serif;fill:#f3c9b8;text-anchor:middle}.b{font:700 17px Arial,sans-serif;fill:#231a2e;text-anchor:middle}.n{font:13px Arial,sans-serif;fill:#4a3a52;text-anchor:middle}.a{stroke:#ffb45f;stroke-width:3;fill:none;marker-end:url(#seta)}</style>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffb45f"/></marker></defs>
+<rect width="960" height="420" fill="#21182b"/><rect x="18" y="18" width="924" height="384" rx="18" fill="#2c2038" stroke="#ff795b" stroke-width="2"/>
+<text x="480" y="62" class="t">ARA 420 Studio · Ideias viram peças</text>
+<text x="480" y="90" class="s">criação e exportação no navegador — sem conta, sem servidor do projeto</text>
+<g><rect x="48" y="140" width="180" height="150" rx="14" fill="#ffd9a8"/><text x="138" y="182" class="b">Começar</text><text x="138" y="212" class="n">4 modelos prontos</text><text x="138" y="236" class="n">texto · formas</text><text x="138" y="260" class="n">imagem do aparelho</text></g>
+<path class="a" d="M238 215 H292"/>
+<g><rect x="302" y="140" width="200" height="150" rx="14" fill="#ff9d76"/><text x="402" y="182" class="b">Canvas Fabric.js</text><text x="402" y="212" class="n">arrastar e selecionar</text><text x="402" y="236" class="n">post 1080×1080</text><text x="402" y="260" class="n">story 1080×1920 · paisagem</text></g>
+<path class="a" d="M512 215 H566"/>
+<g><rect x="576" y="140" width="170" height="150" rx="14" fill="#cdbcf5"/><text x="661" y="182" class="b">Personalizar</text><text x="661" y="212" class="n">cor · fonte · tamanho</text><text x="661" y="236" class="n">camadas: frente/trás</text><text x="661" y="260" class="n">excluir elemento</text></g>
+<path class="a" d="M756 215 H800"/>
+<g><rect x="810" y="140" width="110" height="150" rx="14" fill="#a8d8b9"/><text x="865" y="182" class="b">PNG</text><text x="865" y="212" class="n">exportação</text><text x="865" y="236" class="n">ampliada ×3</text><text x="865" y="260" class="n">download local</text></g>
+<text x="480" y="348" class="s">React 18 + Vite · porta local 4200 · a única rede da página é a fonte do Google Fonts</text>
+<text x="480" y="376" class="s">a imagem enviada é lida com FileReader e não sai do aparelho</text>
+</svg>
